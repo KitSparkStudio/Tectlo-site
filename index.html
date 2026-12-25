@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kitspark Studio · Roomio</title>
-  <meta name="description" content="Roomio — move-in inspections, room blueprints, and roommate utility splitting by Kitspark Studio." />
+  <title>Kitspark Studio · Tectlo</title>
+  <meta name="description" content="Tectlo — move-in inspections, room blueprints, and roommate utility splitting by Kitspark Studio." />
   <meta name="theme-color" content="#0B0E11" />
   <link rel="icon" href="./logo.png" type="image/png" />
   <style>
@@ -190,7 +190,6 @@
     .dot-coral { background: var(--coral); box-shadow: 0 0 10px rgba(255,107,74,0.3); }
 
     .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .card {
       background: var(--surface);
       backdrop-filter: blur(14px);
@@ -199,25 +198,6 @@
     }
     .card h3 { font-size: 16px; margin-bottom: 8px; }
     .card p { color: var(--muted); font-size: 14px; }
-
-    .price-card { position: relative; display: flex; flex-direction: column; gap: 8px; min-height: 100%; }
-    .price-card.featured {
-      border-color: color-mix(in srgb, var(--coral) 40%, var(--border));
-      box-shadow: 0 0 0 1px color-mix(in srgb, var(--coral) 18%, transparent);
-    }
-    .badge {
-      position: absolute; top: 14px; right: 14px;
-      font-size: 11px; font-weight: 700; color: #fff;
-      background: var(--coral); padding: 4px 10px; border-radius: 999px;
-    }
-    .price-amount { font-size: 30px; font-weight: 700; letter-spacing: -0.03em; }
-    .price-period { color: var(--muted); font-size: 13px; }
-    .price-note { color: var(--muted); font-size: 13px; flex: 1; }
-    .price-footnote {
-      margin-top: 16px; font-size: 13px; color: var(--muted);
-      background: var(--ghost-bg); border: 1px solid var(--border);
-      border-radius: 14px; padding: 14px 16px;
-    }
 
     .privacy-box {
       background: var(--surface);
@@ -267,7 +247,6 @@
 
     @media (max-width: 900px) {
       .preview-stage { grid-template-columns: repeat(2, 1fr); }
-      .grid-3 { grid-template-columns: 1fr; }
       .nav-links { gap: 12px; font-size: 13px; }
       .brand-name span { display: none; }
     }
@@ -289,13 +268,12 @@
         <span class="brand-logo-wrap"><img src="./ks-logo.jpg" alt="Kitspark Studio" /></span>
         <span class="brand-name">
           <strong>Kitspark Studio</strong>
-          <span>Roomio</span>
+          <span>Tectlo</span>
         </span>
       </a>
       <div class="nav-right">
         <nav class="nav-links" aria-label="Primary">
           <a href="#features" data-scroll data-i18n="nav_features">Features</a>
-          <a href="#pricing" data-scroll data-i18n="nav_pricing">Pricing</a>
           <a href="#disclaimer" data-scroll data-i18n="nav_disclaimer">Disclaimer</a>
           <a href="#privacy" data-scroll data-i18n="nav_privacy">Privacy</a>
           <a href="#support" data-scroll data-i18n="nav_support">Support</a>
@@ -316,12 +294,12 @@
 
   <main class="container" id="top">
     <section class="hero">
-      <div class="hero-emblem"><img src="./logo.png" alt="Roomio" /></div>
+      <div class="hero-emblem"><img src="./logo.png" alt="Tectlo" /></div>
       <div class="pill" data-i18n="pill">iOS · Inspection · Blueprint · Utilities</div>
-      <h1 data-i18n="hero_title">Roomio</h1>
+      <h1 data-i18n="hero_title">Tectlo</h1>
       <p class="hero-lead" data-i18n="hero_lead">Move-in inspections, rectangular room blueprints, and roommate utility splitting — organized by house, with five-language UI.</p>
       <div class="hero-actions">
-        <a class="btn-primary" href="#pricing" data-scroll data-i18n="cta_pricing">View pricing</a>
+        <a class="btn-primary" href="#features" data-scroll data-i18n="cta_features">See features</a>
         <a class="btn-ghost" href="#disclaimer" data-scroll data-i18n="cta_disclaimer">Disclaimer &amp; support</a>
       </div>
     </section>
@@ -329,7 +307,7 @@
     <div class="preview-section" id="preview">
       <div class="mac-frame">
         <div class="mac-menubar">
-          <span data-i18n="preview_bar">Roomio flow — house · inspect · blueprint · utilities</span>
+          <span data-i18n="preview_bar">Tectlo flow — house · inspect · blueprint · utilities</span>
         </div>
         <div class="preview-stage">
           <div class="preview-card">
@@ -357,7 +335,7 @@
     </div>
 
     <section id="features">
-      <h2><span class="dot-cyan"></span><span data-i18n="features_h2">What Roomio does</span></h2>
+      <h2><span class="dot-cyan"></span><span data-i18n="features_h2">What Tectlo does</span></h2>
       <div class="grid">
         <div class="card">
           <h3 data-i18n="f1_t">House-first switching</h3>
@@ -386,33 +364,10 @@
       </div>
     </section>
 
-    <section id="pricing">
-      <h2><span class="dot-coral"></span><span data-i18n="pricing_h2">Pricing</span></h2>
-      <div class="grid-3">
-        <div class="card price-card">
-          <h3 data-i18n="plan_monthly_t">Monthly</h3>
-          <div><span class="price-amount">$2.99</span> <span class="price-period" data-i18n="plan_monthly_period">/ month</span></div>
-          <p class="price-note" data-i18n="plan_monthly_p">Auto-renewing monthly subscription. Flexible access — cancel anytime.</p>
-        </div>
-        <div class="card price-card">
-          <h3 data-i18n="plan_yearly_t">Yearly</h3>
-          <div><span class="price-amount">$9.99</span> <span class="price-period" data-i18n="plan_yearly_period">/ year</span></div>
-          <p class="price-note" data-i18n="plan_yearly_p">Auto-renewing yearly subscription. Save about 72% compared with monthly.</p>
-        </div>
-        <div class="card price-card featured">
-          <span class="badge" data-i18n="plan_best">Best Value</span>
-          <h3 data-i18n="plan_lifetime_t">Lifetime</h3>
-          <div><span class="price-amount">$14.99</span> <span class="price-period" data-i18n="plan_lifetime_period">one-time</span></div>
-          <p class="price-note" data-i18n="plan_lifetime_p">One-time purchase. Pay once to unlock all Pro features forever.</p>
-        </div>
-      </div>
-      <p class="price-footnote" data-i18n="pricing_footnote">Prices shown are reference USD. The amount charged follows the App Store price in your region. Auto-renewing subscriptions can be managed or canceled anytime in Settings → Apple Account → Subscriptions.</p>
-    </section>
-
     <section id="disclaimer">
       <h2><span class="dot-coral"></span><span data-i18n="disclaimer_h2">Disclaimer</span></h2>
       <div class="privacy-box disclaimer">
-        <p class="lead" data-i18n="disclaimer_lead">Roomio is a personal productivity tool. Please read these limits carefully before relying on any report, measurement, or bill figure.</p>
+        <p class="lead" data-i18n="disclaimer_lead">Tectlo is a personal productivity tool. Please read these limits carefully before relying on any report, measurement, or bill figure.</p>
         <ul>
           <li><strong data-i18n="d1_t">Inspections &amp; deposit disputes</strong> — <span data-i18n="d1_p">Inspection reports, photos, and signatures are assistive records only. They are not legal advice, property quality certification, or a ruling on deposit / repair liability. Handover details must follow your lease and written confirmation with landlord, tenant, or management.</span></li>
           <li><strong data-i18n="d2_t">Room sizes &amp; furniture layouts</strong> — <span data-i18n="d2_p">Space measurements and blueprints are for layout planning only. Measurement error, walls, pipes, baseboards, door/window swing, or real furniture sizes may differ. Always re-measure on site before construction or ordering.</span></li>
@@ -427,12 +382,12 @@
     <section id="privacy">
       <h2><span class="dot-cyan"></span><span data-i18n="privacy_h2">Privacy Policy</span></h2>
       <div class="privacy-box">
-        <p class="lead" data-i18n="privacy_lead">Kitspark Studio built Roomio to keep your home records practical and private. This page explains how data is stored and when it may move between devices.</p>
+        <p class="lead" data-i18n="privacy_lead">Kitspark Studio built Tectlo to keep your home records practical and private. This page explains how data is stored and when it may move between devices.</p>
         <ul>
           <li><strong data-i18n="p1_t">On-device storage &amp; iCloud</strong> — <span data-i18n="p1_p">Inspection photos, annotations, signatures, room blueprints, and bill records stay on your device and, when you enable sync, in your own Apple iCloud account. If you use roommate pairing or shared-house features, only the data needed for sync and collaboration is transmitted for that purpose — not for unrelated advertising profiles.</span></li>
           <li><strong data-i18n="p2_t">Purchases &amp; subscriptions</strong> — <span data-i18n="p2_p">In-app purchases and subscriptions are processed by the Apple App Store. We do not receive your full payment card details or your Apple ID password.</span></li>
           <li><strong data-i18n="p3_t">Support email</strong> — <span data-i18n="p3_p">If you email kitspark.support@gmail.com for help, the message and any replies are used only to resolve your request and communicate with you.</span></li>
-          <li><strong data-i18n="p4_t">Updates &amp; contact</strong> — <span data-i18n="p4_p">This policy may change as Roomio features evolve. For privacy questions, contact kitspark.support@gmail.com.</span></li>
+          <li><strong data-i18n="p4_t">Updates &amp; contact</strong> — <span data-i18n="p4_p">This policy may change as Tectlo features evolve. For privacy questions, contact kitspark.support@gmail.com.</span></li>
         </ul>
       </div>
     </section>
@@ -451,9 +406,10 @@
 
   <footer>
     <div class="container">
-      <span data-i18n="footer">© 2026 Kitspark Studio · Roomio</span>
+      <span data-i18n="footer">© 2026 Kitspark Studio · Tectlo</span>
       · <a href="#disclaimer" data-scroll data-i18n="footer_disclaimer">Disclaimer</a>
       · <a href="#privacy" data-scroll data-i18n="footer_privacy">Privacy</a>
+      · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="footer_terms">Terms of Use</a>
       · <a href="#support" data-scroll data-i18n="footer_support">Support</a>
       · <a href="mailto:kitspark.support@gmail.com">kitspark.support@gmail.com</a>
     </div>
@@ -489,7 +445,7 @@
       }
 
       document.addEventListener("DOMContentLoaded", () => {
-        const i18n = window.RoomioSiteI18n;
+        const i18n = window.TectloSiteI18n;
         if (i18n) {
           langSelect.value = i18n.detectLang();
           langSelect.addEventListener("change", () => i18n.setLang(langSelect.value));

@@ -1,5 +1,5 @@
 /**
- * Roomio site — 5 languages (en / ja / ko / zh-Hans / zh-Hant)
+ * Tectlo site — 5 languages (en / ja / ko / zh-Hans / zh-Hant)
  * URL: ?lang=en | browser match | persisted preference | default en
  */
 (function () {
@@ -95,18 +95,18 @@
 
   const INDEX = {
     "title": {
-      "en": "Kitspark Studio · Roomio",
-      "ja": "Kitspark Studio · Roomio",
-      "ko": "Kitspark Studio · Roomio",
-      "zh-Hans": "Kitspark Studio · Roomio",
-      "zh-Hant": "Kitspark Studio · Roomio"
+      "en": "Kitspark Studio · Tectlo",
+      "ja": "Kitspark Studio · Tectlo",
+      "ko": "Kitspark Studio · Tectlo",
+      "zh-Hans": "Kitspark Studio · Tectlo",
+      "zh-Hant": "Kitspark Studio · Tectlo"
     },
     "desc": {
-      "en": "Roomio — move-in inspections, room blueprints, and roommate utility splitting by Kitspark Studio.",
-      "ja": "Roomio — 入居検収、部屋ブループリント、光熱費の割り勘。Kitspark Studio。",
-      "ko": "Roomio — 입주 점검, 방 도면, 공과금 분담. Kitspark Studio.",
-      "zh-Hans": "Roomio — 验房记录、房间蓝图与合租水电分摊。Kitspark Studio。",
-      "zh-Hant": "Roomio — 驗房紀錄、房間藍圖與合租水電分攤。Kitspark Studio。"
+      "en": "Tectlo — move-in inspections, room blueprints, and roommate utility splitting by Kitspark Studio.",
+      "ja": "Tectlo — 入居検収、部屋ブループリント、光熱費の割り勘。Kitspark Studio。",
+      "ko": "Tectlo — 입주 점검, 방 도면, 공과금 분담. Kitspark Studio.",
+      "zh-Hans": "Tectlo — 验房记录、房间蓝图与合租水电分摊。Kitspark Studio。",
+      "zh-Hant": "Tectlo — 驗房紀錄、房間藍圖與合租水電分攤。Kitspark Studio。"
     },
     "nav_features": {
       "en": "Features",
@@ -114,13 +114,6 @@
       "ko": "기능",
       "zh-Hans": "功能",
       "zh-Hant": "功能"
-    },
-    "nav_pricing": {
-      "en": "Pricing",
-      "ja": "料金",
-      "ko": "요금",
-      "zh-Hans": "定价",
-      "zh-Hant": "定價"
     },
     "nav_disclaimer": {
       "en": "Disclaimer",
@@ -152,11 +145,11 @@
       "zh-Hant": "iOS · 驗房 · 藍圖 · 水電"
     },
     "hero_title": {
-      "en": "Roomio",
-      "ja": "Roomio",
-      "ko": "Roomio",
-      "zh-Hans": "Roomio",
-      "zh-Hant": "Roomio"
+      "en": "Tectlo",
+      "ja": "Tectlo",
+      "ko": "Tectlo",
+      "zh-Hans": "Tectlo",
+      "zh-Hant": "Tectlo"
     },
     "hero_lead": {
       "en": "Move-in inspections, rectangular room blueprints, and roommate utility splitting — organized by house, with five-language UI.",
@@ -165,12 +158,12 @@
       "zh-Hans": "按房屋整理验房、房间蓝图与合租水电分摊，界面支持五种语言。",
       "zh-Hant": "按房屋整理驗房、房間藍圖與合租水電分攤，介面支援五種語言。"
     },
-    "cta_pricing": {
-      "en": "View pricing",
-      "ja": "料金を見る",
-      "ko": "요금 보기",
-      "zh-Hans": "查看定价",
-      "zh-Hant": "查看定價"
+    "cta_features": {
+      "en": "See features",
+      "ja": "機能を見る",
+      "ko": "기능 보기",
+      "zh-Hans": "查看功能",
+      "zh-Hant": "查看功能"
     },
     "cta_disclaimer": {
       "en": "Disclaimer & support",
@@ -180,11 +173,11 @@
       "zh-Hant": "免責聲明與支援"
     },
     "preview_bar": {
-      "en": "Roomio flow — house · inspect · blueprint · utilities",
-      "ja": "Roomio の流れ — ハウス · 検収 · ブループリント · 光熱費",
-      "ko": "Roomio 흐름 — 하우스 · 점검 · 도면 · 공과금",
-      "zh-Hans": "Roomio 动线 — 房屋 · 验房 · 蓝图 · 水电",
-      "zh-Hant": "Roomio 動線 — 房屋 · 驗房 · 藍圖 · 水電"
+      "en": "Tectlo flow — house · inspect · blueprint · utilities",
+      "ja": "Tectlo の流れ — ハウス · 検収 · ブループリント · 光熱費",
+      "ko": "Tectlo 흐름 — 하우스 · 점검 · 도면 · 공과금",
+      "zh-Hans": "Tectlo 动线 — 房屋 · 验房 · 蓝图 · 水电",
+      "zh-Hant": "Tectlo 動線 — 房屋 · 驗房 · 藍圖 · 水電"
     },
     "pv1_t": {
       "en": "House switch",
@@ -243,11 +236,11 @@
       "zh-Hant": "多幣種帳單與 Pro 趨勢圖。"
     },
     "features_h2": {
-      "en": "What Roomio does",
-      "ja": "Roomio のできること",
-      "ko": "Roomio가 하는 일",
-      "zh-Hans": "Roomio 能做什么",
-      "zh-Hant": "Roomio 能做什麼"
+      "en": "What Tectlo does",
+      "ja": "Tectlo のできること",
+      "ko": "Tectlo가 하는 일",
+      "zh-Hans": "Tectlo 能做什么",
+      "zh-Hant": "Tectlo 能做什麼"
     },
     "f1_t": {
       "en": "House-first switching",
@@ -333,90 +326,6 @@
       "zh-Hans": "用配对码与室友共享房屋数据，应用支持五种语言。",
       "zh-Hant": "用配對碼與室友共享房屋資料，應用支援五種語言。"
     },
-    "pricing_h2": {
-      "en": "Pricing",
-      "ja": "料金",
-      "ko": "요금",
-      "zh-Hans": "定价",
-      "zh-Hant": "定價"
-    },
-    "plan_monthly_t": {
-      "en": "Monthly",
-      "ja": "月額",
-      "ko": "월간",
-      "zh-Hans": "月付",
-      "zh-Hant": "月付"
-    },
-    "plan_monthly_period": {
-      "en": "/ month",
-      "ja": "/ 月",
-      "ko": "/ 월",
-      "zh-Hans": "/ 月",
-      "zh-Hant": "/ 月"
-    },
-    "plan_monthly_p": {
-      "en": "Auto-renewing monthly subscription. Flexible access — cancel anytime.",
-      "ja": "自動更新の月額プラン。柔軟に利用でき、いつでも解約可能。",
-      "ko": "자동 갱신 월간 구독. 유연하게 이용하고 언제든 해지할 수 있습니다.",
-      "zh-Hans": "自动续费月付。按月灵活使用，可随时取消。",
-      "zh-Hant": "自動續費月付。按月靈活使用，可隨時取消。"
-    },
-    "plan_yearly_t": {
-      "en": "Yearly",
-      "ja": "年額",
-      "ko": "연간",
-      "zh-Hans": "年付",
-      "zh-Hant": "年付"
-    },
-    "plan_yearly_period": {
-      "en": "/ year",
-      "ja": "/ 年",
-      "ko": "/ 년",
-      "zh-Hans": "/ 年",
-      "zh-Hant": "/ 年"
-    },
-    "plan_yearly_p": {
-      "en": "Auto-renewing yearly subscription. Save about 72% compared with monthly.",
-      "ja": "自動更新の年額プラン。月額より約72%お得。",
-      "ko": "자동 갱신 연간 구독. 월간 대비 약 72% 절약.",
-      "zh-Hans": "自动续费年付。比月付大约节省 72%。",
-      "zh-Hant": "自動續費年付。比月付大約節省 72%。"
-    },
-    "plan_lifetime_t": {
-      "en": "Lifetime",
-      "ja": "買い切り",
-      "ko": "평생",
-      "zh-Hans": "终身买断",
-      "zh-Hant": "終身買斷"
-    },
-    "plan_lifetime_period": {
-      "en": "one-time",
-      "ja": "一度きり",
-      "ko": "일회성",
-      "zh-Hans": "一次性",
-      "zh-Hant": "一次性"
-    },
-    "plan_lifetime_p": {
-      "en": "One-time purchase. Pay once to unlock all Pro features forever.",
-      "ja": "買い切りプラン。一度の支払いで Pro 機能を永久解放。",
-      "ko": "일회 구매. 한 번 결제로 모든 Pro 기능을 영구 해금.",
-      "zh-Hans": "一次买断。一次付费，永久解锁全部 Pro 功能。",
-      "zh-Hant": "一次買斷。一次付費，永久解鎖全部 Pro 功能。"
-    },
-    "plan_best": {
-      "en": "Best Value",
-      "ja": "おすすめ",
-      "ko": "추천",
-      "zh-Hans": "推荐",
-      "zh-Hant": "推薦"
-    },
-    "pricing_footnote": {
-      "en": "Prices shown are reference USD. The amount charged follows the App Store price in your region. Auto-renewing subscriptions can be managed or canceled anytime in Settings → Apple Account → Subscriptions.",
-      "ja": "表示価格は参考（USD）です。実際の請求額は各地域の App Store 表示に従います。自動更新サブスクリプションは「設定 > Apple アカウント > サブスクリプション」からいつでも管理・解約できます。",
-      "ko": "표시 가격은 참고용(USD)입니다. 실제 결제 금액은 지역 App Store 표시를 따릅니다. 자동 갱신 구독은 설정 > Apple 계정 > 구독에서 언제든 관리하거나 해지할 수 있습니다.",
-      "zh-Hans": "以上为参考美元价格，实际结算以各地区 App Store 显示为准。自动续费订阅可随时在「设置 > Apple 账户 > 订阅」中管理或取消。",
-      "zh-Hant": "以上為參考美元價格，實際結算以各地區 App Store 顯示為準。自動續費訂閱可隨時在「設定 > Apple 帳戶 > 訂閱」中管理或取消。"
-    },
     "disclaimer_h2": {
       "en": "Disclaimer",
       "ja": "免責事項",
@@ -425,11 +334,11 @@
       "zh-Hant": "免責聲明"
     },
     "disclaimer_lead": {
-      "en": "Roomio is a personal productivity tool. Please read these limits carefully before relying on any report, measurement, or bill figure.",
-      "ja": "Roomio は個人向けの記録・計画ツールです。レポート・寸法・金額を頼る前に、以下の限界を必ずご確認ください。",
-      "ko": "Roomio는 개인용 기록·계획 도구입니다. 리포트·치수·금액을 신뢰하기 전에 아래 한계를 꼭 읽어 주세요.",
-      "zh-Hans": "Roomio 是个人效率与记录工具。在依赖任何报告、尺寸或账单数字前，请仔细阅读下列限制。",
-      "zh-Hant": "Roomio 是個人效率與記錄工具。在依賴任何報告、尺寸或帳單數字前，請仔細閱讀下列限制。"
+      "en": "Tectlo is a personal productivity tool. Please read these limits carefully before relying on any report, measurement, or bill figure.",
+      "ja": "Tectlo は個人向けの記録・計画ツールです。レポート・寸法・金額を頼る前に、以下の限界を必ずご確認ください。",
+      "ko": "Tectlo는 개인용 기록·계획 도구입니다. 리포트·치수·금액을 신뢰하기 전에 아래 한계를 꼭 읽어 주세요.",
+      "zh-Hans": "Tectlo 是个人效率与记录工具。在依赖任何报告、尺寸或账单数字前，请仔细阅读下列限制。",
+      "zh-Hant": "Tectlo 是個人效率與記錄工具。在依賴任何報告、尺寸或帳單數字前，請仔細閱讀下列限制。"
     },
     "d1_t": {
       "en": "Inspections & deposit disputes",
@@ -509,11 +418,11 @@
       "zh-Hant": "隱私權政策"
     },
     "privacy_lead": {
-      "en": "Kitspark Studio built Roomio to keep your home records practical and private. This page explains how data is stored and when it may move between devices.",
-      "ja": "Kitspark Studio の Roomio は、住まいの記録を実用的かつプライベートに保てるよう設計しています。データの保存場所と端末間の移動について以下に説明します。",
-      "ko": "Kitspark Studio의 Roomio는 주거 기록을 실용적이면서도 프라이빗하게 유지하도록 설계되었습니다. 데이터가 어디에 저장되고 기기 간에 언제 이동하는지 설명합니다.",
-      "zh-Hans": "Kitspark Studio 打造 Roomio，希望你的居住记录既实用又私密。下文说明数据如何保存，以及在何种情况下会在设备间同步。",
-      "zh-Hant": "Kitspark Studio 打造 Roomio，希望你的居住紀錄既實用又私密。下文說明資料如何保存，以及在何種情況下會在裝置間同步。"
+      "en": "Kitspark Studio built Tectlo to keep your home records practical and private. This page explains how data is stored and when it may move between devices.",
+      "ja": "Kitspark Studio の Tectlo は、住まいの記録を実用的かつプライベートに保てるよう設計しています。データの保存場所と端末間の移動について以下に説明します。",
+      "ko": "Kitspark Studio의 Tectlo는 주거 기록을 실용적이면서도 프라이빗하게 유지하도록 설계되었습니다. 데이터가 어디에 저장되고 기기 간에 언제 이동하는지 설명합니다.",
+      "zh-Hans": "Kitspark Studio 打造 Tectlo，希望你的居住记录既实用又私密。下文说明数据如何保存，以及在何种情况下会在设备间同步。",
+      "zh-Hant": "Kitspark Studio 打造 Tectlo，希望你的居住紀錄既實用又私密。下文說明資料如何保存，以及在何種情況下會在裝置間同步。"
     },
     "p1_t": {
       "en": "On-device storage & iCloud",
@@ -565,11 +474,18 @@
       "zh-Hant": "政策更新與聯絡"
     },
     "p4_p": {
-      "en": "This policy may change as Roomio features evolve. For privacy questions, contact kitspark.support@gmail.com.",
+      "en": "This policy may change as Tectlo features evolve. For privacy questions, contact kitspark.support@gmail.com.",
       "ja": "本ポリシーは機能の追加・変更に伴い更新されることがあります。プライバシーに関するご質問は kitspark.support@gmail.com までご連絡ください。",
-      "ko": "Roomio 기능이 바뀌면 본 방침도 업데이트될 수 있습니다. 개인정보 관련 문의는 kitspark.support@gmail.com으로 연락해 주세요.",
+      "ko": "Tectlo 기능이 바뀌면 본 방침도 업데이트될 수 있습니다. 개인정보 관련 문의는 kitspark.support@gmail.com으로 연락해 주세요.",
       "zh-Hans": "本政策可能随功能调整而更新。如有隐私相关问题，请联系 kitspark.support@gmail.com。",
       "zh-Hant": "本政策可能隨功能調整而更新。如有隱私相關問題，請聯絡 kitspark.support@gmail.com。"
+    },
+    "footer_terms": {
+      "en": "Terms of Use",
+      "ja": "利用規約",
+      "ko": "이용 약관",
+      "zh-Hans": "使用条款",
+      "zh-Hant": "使用條款"
     },
     "footer_privacy": {
       "en": "Privacy",
@@ -607,11 +523,11 @@
       "zh-Hant": "已複製"
     },
     "footer": {
-      "en": "© 2026 Kitspark Studio · Roomio",
-      "ja": "© 2026 Kitspark Studio · Roomio",
-      "ko": "© 2026 Kitspark Studio · Roomio",
-      "zh-Hans": "© 2026 Kitspark Studio · Roomio",
-      "zh-Hant": "© 2026 Kitspark Studio · Roomio"
+      "en": "© 2026 Kitspark Studio · Tectlo",
+      "ja": "© 2026 Kitspark Studio · Tectlo",
+      "ko": "© 2026 Kitspark Studio · Tectlo",
+      "zh-Hans": "© 2026 Kitspark Studio · Tectlo",
+      "zh-Hant": "© 2026 Kitspark Studio · Tectlo"
     },
     "footer_disclaimer": {
       "en": "Disclaimer",
@@ -627,20 +543,13 @@
       "zh-Hans": "支持",
       "zh-Hant": "支援"
     },
-    "footer_pricing": {
-      "en": "Pricing",
-      "ja": "料金",
-      "ko": "요금",
-      "zh-Hans": "定价",
-      "zh-Hant": "定價"
-    },
   };
 
   function applyPage(lang) {
     applyAttrs(document, INDEX, lang);
   }
 
-  window.RoomioSiteI18n = {
+  window.TectloSiteI18n = {
     detectLang,
     setLang,
     mountSwitcher,
